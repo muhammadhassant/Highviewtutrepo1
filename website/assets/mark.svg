@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="400" height="400">
+  <!-- Highview Tutors favicon — HCC palette -->
+  <circle cx="500" cy="500" r="500" fill="#101a26"/>
+  <circle cx="500" cy="500" r="430" fill="none" stroke="#0f7b5f" stroke-width="14" opacity="0.75"/>
+  <path d="M265 660 L500 430 L735 660" fill="none" stroke="#0f7b5f" stroke-width="88" stroke-linejoin="miter" stroke-linecap="butt"/>
+  <path d="M383 455 L500 338 L617 455" fill="none" stroke="#57c2a2" stroke-width="62" stroke-linejoin="miter" stroke-linecap="butt"/>
+</svg>
